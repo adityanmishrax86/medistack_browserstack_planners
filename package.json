@@ -1,0 +1,26 @@
+{
+  "name": "dev_day_code_sdk",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:bs": "npx playwright test --project=browserstack",
+    "show-report": "playwright show-report",
+    "postinstall": "npm update browserstack-node-sdk",
+    "test-browserstack": "browserstack-node-sdk playwright test",
+    "test:bs-browserstack": "npx browserstack-node-sdk playwright test --project=browserstack",
+    "show-report-browserstack": "browserstack-node-sdk playwright show-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+  "@types/node": "^24.10.1",
+    "browserstack-node-sdk": "^1.46.6",
+    "dotenv": "^16.1.4"
+  }
+
+}
